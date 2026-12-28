@@ -1,0 +1,90 @@
+# Translation template for the WebToAll plugin.
+# Copyright (C) WebToAll
+# This file is distributed under the same license as the WebToAll package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WebToAll 1.0.0\n"
+"Report-Msgid-Bugs-To: https://webtoall.org/\n"
+"POT-Creation-Date: 2026-10-25 14:50+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "(opens in a new tab)"
+msgstr ""
+
+msgid ""
+"Adds the WebToAll accessibility widget to your site: one code, no theme "
+"editing."
+msgstr ""
+
+msgid "In the footer"
+msgstr ""
+
+msgid "In the header (recommended)"
+msgstr ""
+
+msgid "Install guide"
+msgstr ""
+
+msgid "Open the dashboard"
+msgstr ""
+
+msgid ""
+"Paste your site's install code. You'll find it in the dashboard, under Sites."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Site code"
+msgstr ""
+
+msgid ""
+"The widget is loaded from webtoall.org on every public page of this site. "
+"Your visitors' browsers download it and fetch this site's widget settings "
+"from our servers. It sets no cookies and stores no personal data: it tells "
+"us which page addresses exist on the site (without the query string) and "
+"counts how the panel is used, with no visitor identifier. On the free plan, "
+"the panel shows a link to WebToAll."
+msgstr ""
+
+msgid "The widget is off until you paste a code."
+msgstr ""
+
+msgid "The widget is on. Open your site to see it."
+msgstr ""
+
+msgid ""
+"This doesn't look like a WebToAll code. Copy it from the dashboard, under "
+"Sites."
+msgstr ""
+
+#. translators: %s: link to the WebToAll privacy policy.
+#, php-format
+msgid ""
+"This site uses WebToAll, an accessibility widget that lets visitors change "
+"how a page looks, such as text size and contrast. The widget is loaded from "
+"webtoall.org. It keeps each visitor's own panel choices in their browser "
+"(local storage and session storage) and sets no cookie. webtoall.org "
+"receives the paths of this site's pages (without the query string) and "
+"anonymous counts of how the panel is used, with no visitor identifier. Read "
+"%s."
+msgstr ""
+
+msgid "WebToAll"
+msgstr ""
+
+msgid "WebToAll's privacy policy"
+msgstr ""
+
+msgid "Where to load it"
+msgstr ""
+
+msgid "You can paste the whole code or just the id (it starts with \"s\")."
+msgstr ""
